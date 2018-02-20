@@ -69,7 +69,7 @@ Aconselha-se a leitura do livro [Pro Git](http://git-scm.com/book/en/v2), nomead
 
 O [Gradle](https://gradle.org/) é uma ferramenta para a automatização dos processos associados à construção de software, tais como: compilação, execução de testes, criação de arquivos ".jar" e a geração de documentação a partir dos ficheiros fonte. Esta ferramenta é constituída por uma biblioteca Java e um script a para execução na linha de comando ("gradlew.bat").
 
-As tarefas automatizadas pelo Gradlesão descritas em ficheiros `.gradle`, designados de _configuration scripts_, e tipicamente com o nome "build.gradle".
+As tarefas automatizadas pelo Gradle são descritas em ficheiros `.gradle`, designados de _configuration scripts_, e tipicamente com o nome "build.gradle".
 
 A utilização do Gradle, ou de ferramentas similares, apresenta as seguintes vantagens:
 
