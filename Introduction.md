@@ -15,11 +15,11 @@
 A avaliação desta unidade curricular é constituída:
 
 * Avaliação do projecto realizado durante o semestre.
- * Realizada após o fim das aulas.
- * 100% da nota final.
+  * Realizada após o fim das aulas.
+  * 100% da nota final.
 
 * Avaliação individual intercalar.
- * A obtenção de classificação negativa resulta na realização de uma prova oral que decide sobre o prosseguimento na unidade curricular.
+  * A obtenção de classificação negativa resulta na realização de uma prova oral que decide sobre o prosseguimento na unidade curricular.
 
 A avaliação do projecto inclui os seguintes aspectos:
 
