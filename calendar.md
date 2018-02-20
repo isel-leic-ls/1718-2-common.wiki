@@ -33,11 +33,11 @@
   * Etapa 2
 
 * S9 - 23/4
-  * Apresentação da etapa 2, realizada pelos grupos
-  * Apresentação de temas adicionais (protocolo HTTP, exemplos de código)
+  * Avaliações
 
 * S10 - 30/4
-  * Avaliações
+  * Apresentação da etapa 2, realizada pelos grupos
+  * Apresentação de temas adicionais (protocolo HTTP, exemplos de código)
   * Etapa 3
 
 * S11 - 7/5
