@@ -4,7 +4,7 @@
 * Entrega da etapa 0 até 3 de Março. 
 * Entrega da etapa 1 até 24 de Março.
 * Entrega da etapa 2 até 21 de Abril.
-* Entrega da etapa 4 até 19 de Maio.
+* Entrega da etapa 3 até 19 de Maio.
 * Entrega da versão final até 9 de Junho.
 
 ## Semanas ##
