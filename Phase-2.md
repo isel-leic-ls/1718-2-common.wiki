@@ -35,7 +35,7 @@ All the `GET` method commands must support the `accept` header, defining the for
 * `text/html` - Hypertext Markup Language (HTML).
 * `application/json` - [Javascript Object Notation (JSON)](http://json.org/).
 
-An usage example is `GET /boards accept:text/html`
+An usage example is `GET /cinemas accept:text/html`
 
 If the `accept` header is absent, then the `text/html` format should be used.
 
