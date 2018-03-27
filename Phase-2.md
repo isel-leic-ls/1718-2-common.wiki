@@ -56,7 +56,7 @@ A _ticket_ is associated to one _session_ and is characterized by:
 
 The application should support the following additional commands:
 
-* `POST /cinemas/{cid}/theaters/{tid}/sessions/{sid}/tickets` - creates a new ticket 
+* `POST /cinemas/{cid}/theaters/{tid}/sessions/{sid}/tickets` - creates a new ticket given the following parameters
   * `row` - row letter;	
   * `seat` - seat number.
 	
