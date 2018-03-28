@@ -69,9 +69,9 @@ The application should support the following additional commands:
 * `DELETE /cinemas/{cid}/theaters/{tid}/sessions/{sid}/tickets` - removes a ticket set, given the following parameter that can occur multiple times (e.g. `tkid`=A3&`tkid`=B5`).
   * `tkid` - ticket identifier composed of the row letter and its number on the row.
 
-* `GET /cinemas/{cid}/sessions/date/{d}` - return a list with the sessions in cinema `cid` in the day of the year `d`.
+* `GET /cinemas/{cid}/sessions/date/{dmy}` - return a list with the sessions in cinema `cid` in the date `dmy`, `dmy` contain day, month and year
 
-* `GET /movies/{mid}/sessions/date/{d}` - returns a list with the sessions for the movie identified by `mid` in the day of the year `d` given one of the following optional parameters:
+* `GET /movies/{mid}/sessions/date/{dmy}` - returns a list with the sessions for the movie identified by `mid` in the day of the year `d` given one of the following optional parameters:
   * `city` - the city name;
   * `cid` - the cinema identifier;
   * `available`- the minimum number of available seats.
