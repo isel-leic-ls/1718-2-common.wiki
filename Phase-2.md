@@ -56,13 +56,13 @@ A _ticket_ is associated to one _session_ and is characterized by:
 
 The application should support the following additional commands:
 
-* `POST /cinemas/{cid}/theaters/{tid}/sessions/{sid}/tickets` - creates a new ticket given the following parameters
+* `POST /cinemas/{cid}/theaters/{tid}/sessions/{sid}/tickets` - creates a new ticket given the following parameters:
   * `row` - row letter;	
   * `seat` - seat number.
 	
 * `GET /cinemas/{cid}/theaters/{tid}/sessions/{sid}/tickets` - returns a list with all tickets for a session.	
 
-* `GET /cinemas/{cid}/theaters/{tid}/sessions/{sid}/tickets/{tkid}` - returns the detailed information of the ticket, includes session information.
+* `GET /cinemas/{cid}/theaters/{tid}/sessions/{sid}/tickets/{tkid}` - returns the detailed information of the ticket, including session information.
 
 * `GET /cinemas/{cid}/theaters/{tid}/sessions/{sid}/tickets/available` - returns the number of available tickets for a session.	 	 
 
