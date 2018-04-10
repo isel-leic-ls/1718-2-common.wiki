@@ -71,7 +71,7 @@ The application should support the following additional commands:
 
 * `GET /cinemas/{cid}/sessions/date/{dmy}` - return a list with the sessions in cinema `cid` in the date `dmy`, where `dmy` contains day, month and year.
 
-* `GET /movies/{mid}/sessions/date/{dmy}` - returns a list with the sessions for the movie identified by `mid` in the day of the year `d` given one of the following optional parameters:
+* `GET /movies/{mid}/sessions/date/{dmy}` - returns a list with the sessions for the movie identified by `mid` in the day of the year `dmy` given one of the following optional parameters:
   * `city` - the city name;
   * `cid` - the cinema identifier;
   * `available`- the minimum number of available seats.
