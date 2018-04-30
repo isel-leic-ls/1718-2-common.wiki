@@ -10,13 +10,11 @@ This document describes the requirements for the third phase of the Software Lab
 
 The main requirement for the third phase is the delivery of an HTTP server able to handle all the `GET` commands developed on the first and second phases.
 This server must use the HTTP (Hypertext Transfer Protocol) protocol to receive command requests and return their responses.
-The response's contents must use the `text/plain`,  and `text/html`.
+The response's contents must use the `text/plain`, `text/html` and application.
 
 ### Additional commands ###
 
 The application must support the additional commands:
-
-* `GET /users` lists all the users.
 
 * The console application must also implement the additional `LISTEN /`, which starts the HTTP server. This command receives a `port` parameter containing the TCP port where the server should listen for requests.
 
