@@ -33,7 +33,7 @@ For instance, the document returned on a successful `GET` to `/books/{bid}` must
 * All the representations must include a link to the root (home) representation.
 
 ![Link graph](https://docs.google.com/drawings/d/e/2PACX-1vR5BYizk7FJ1lZbAk0tOeQPzwkCdjyV1LR8xjvA40v5CHyWUukEi-PX0Iq2DMTTEB-1xyNCUrvjHCsl/pub?w=2640&h=942)
-(Click [here](https://docs.google.com/drawings/d/e/2PACX-1vR5BYizk7FJ1lZbAk0tOeQPzwkCdjyV1LR8xjvA40v5CHyWUukEi-PX0Iq2DMTTEB-1xyNCUrvjHCsl/pub?w=2640&h=942)
+(Click [here](https://docs.google.com/drawings/d/e/2PACX-1vR5BYizk7FJ1lZbAk0tOeQPzwkCdjyV1LR8xjvA40v5CHyWUukEi-PX0Iq2DMTTEB-1xyNCUrvjHCsl/pub?w=2640&h=942) for a bigger picture)
 
 ## Delivery
 
