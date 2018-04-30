@@ -25,10 +25,10 @@ The application must support the additional commands:
 The responses for any successful request must fulfil the following requirements:
 
 * When the response is represented in the HTML format and contains a list, then each item must include a link to the item detail.
-For instance, the HTML document returned on a successful `GET` to `/books` must include links to each course, pointing to `/books/{bid}`.
+For instance, the HTML document returned on a successful `GET` to `/cinemas` must include links to each course, pointing to `/cinemas/{cid}`.
 
 * The responses must also contain the links required to ensure the navigability between all the resources, as defined in the following graph.
-For instance, the document returned on a successful `GET` to `/books/{bid}` must contain a link to `/books`.
+For instance, the document returned on a successful `GET` to `/cinemas/{cid}` must contain a link to `/cinemas`.
 
 * All the representations must include a link to the root (home) representation.
 
@@ -37,4 +37,4 @@ For instance, the document returned on a successful `GET` to `/books/{bid}` must
 
 ## Delivery
 
-This project phase must be delivery until May 12 (end of week 12), via the creation of a 0.3.0 tag on the GitHub repository.
+This project phase must be delivery until May 19 (end of week 12), via the creation of a 0.3.0 tag on the GitHub repository.
