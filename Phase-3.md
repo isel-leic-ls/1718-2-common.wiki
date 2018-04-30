@@ -14,8 +14,6 @@ The response's contents must use the `text/plain`, `text/html` and `application/
 
 ### Additional commands ###
 
-The application must support the additional commands:
-
 * The console application must also implement the additional `LISTEN /`, which starts the HTTP server. This command receives a `port` parameter containing the TCP port where the server should listen for requests.
 
 ### Hypermedia
