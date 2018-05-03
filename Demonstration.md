@@ -28,7 +28,7 @@
 1. List all tickets for War Games session, using `text/html` with the output sent to a file
 1. List all sessions in text/plain in cinema NOS for current day
 1. List all sessions in text/plain in cinema NOS for 9-5-2018
-1. List all sessions in text/plain for movie War Games in city Porto 
+1. List all sessions in text/plain for movie War Games in city Porto in 8-5-2018
 1. Delete the two created tickets
 1. List all tickets for War Games session
 1. Exit the application
