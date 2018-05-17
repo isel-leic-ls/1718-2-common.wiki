@@ -49,7 +49,7 @@ For that, the representations for the following resources should be augmented wi
 * `/movies` - form to add a new movie.
 * `/cinemas/{cid}` - form to add a new theater.
 * `/cinemas/{cid}/theaters/{tid}`- form to add a new session.
-* `/cinemas/{cid}/theaters/{tid}/sessions{sid}` - form to add a new ticket
+* `/cinemas/{cid}/theaters/{tid}/sessions/{sid}` - form to add a new ticket
 
 Each one of these forms must, when submitted, send a POST request to the associated resource. 
 For instance:
