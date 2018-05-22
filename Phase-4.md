@@ -20,7 +20,7 @@ Host the application on the [Heroku](https://www.heroku.com/).
 * Create an [Heroku](https://www.heroku.com) free account. Heroku is an example of a Platform-as-a-Service (PaaS) provider.
 * Install the [Heroku CLI (Command Line Interface)](https://devcenter.heroku.com/articles/heroku-cli) on all the development machines.
 * On the Heroku web site, create a new [application](https://dashboard.heroku.com/apps)
-  * The name should follow the following structure:`isel-ls-1718-2-g<número-do-grupo>`.
+  * The name should follow the following structure:`isel-ls-1718-2-li4<d ou d>-g<número-do-grupo>`.
   * Select the "Europe" region.
 * On the application home page, provision the "Heroku Postgres" add-on using the "Hobby Dev - Free" plan.
   * The `JDBC_DATABASE_URL` environment variable will be automatically added to Java the execution environment.
@@ -28,7 +28,7 @@ Host the application on the [Heroku](https://www.heroku.com/).
 * Create the `settings.gradle` file with the project name.
 * Create the `Procfile` file with the Heroku project name and the activation string.
 * On the command line, do `heroku login`.
-* On the command line, inside the project root folder, do `heroku git:remote -a isel-ls-1718-2-gXX`. This will create a Git remote pointing to the Heroku repository.
+* On the command line, inside the project root folder, do `heroku git:remote -a isel-ls-1718-2-li4X-gXX`. This will create a Git remote pointing to the Heroku repository.
 
 ### Use the Movies API
 
