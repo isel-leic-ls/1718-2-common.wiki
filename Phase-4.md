@@ -32,7 +32,7 @@ Host the application on the [Heroku](https://www.heroku.com/).
 
 ### Use the Movies API
 
-* When creating a cinema, use the [Movies API](https://www.themoviedb.org/documentation/api?language=en) to fetch the cinema information based on the given movie identifier, which becomes the only mandatory parameter.
+* When creating a cinema, use the [Movies API](https://www.themoviedb.org/documentation/api?language=en) to fetch the movie information based on the given movie identifier, which becomes the only mandatory parameter.
 
 ### Logging
 
