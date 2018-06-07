@@ -12,7 +12,6 @@
 
 ## Quinta-feira, dia 14 de Junho ##
 
-Filipe, Jorge
 * 10:00-11:30 - G9  - LI41D 
 * 11:30-13:00 - G11 - LI41D
 * 14:00-15:30 - G1  - LI41D
